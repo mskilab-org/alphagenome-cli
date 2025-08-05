@@ -61,3 +61,10 @@ alphagenome \
     --fold-change 1.5
 ```
 This will process `my_variants.vcf`, find variants near MYC and BCL2, run the AlphaGenome prediction for the T-cell ontology, filter for results with at least a 1.5 fold-change in RNA-seq, and save the output to `myc_bcl2_analysis.json`.
+
+## Credits
+
+This tool is a wrapper for the AlphaGenome model.
+
+- **Repository**: [https://github.com/google-deepmind/alphagenome](https://github.com/google-deepmind/alphagenome)
+- **Preprint**: [https://www.biorxiv.org/content/10.1101/2025.06.25.661532v1](https://www.biorxiv.org/content/10.1101/2025.06.25.661532v1)
