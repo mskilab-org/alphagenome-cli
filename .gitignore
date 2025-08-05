@@ -1,0 +1,25 @@
+# Aider
+.aider*
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv
+venv/
+env/
+.env
+
+# Test results
+.coverage
+.pytest_cache/
+htmlcov/
+
+# IDE directories
+.idea/
+.vscode/
